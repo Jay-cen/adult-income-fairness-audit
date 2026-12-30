@@ -1,0 +1,21 @@
+# Local datasets
+data/
+*.data
+*.test
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials and environment settings
+.env
+.env.*
